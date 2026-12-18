@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 334" font-family="sans-serif">
+<rect width="760" height="334" fill="#0a1120"/>
+<text x="28" y="38" fill="#e8eefc" font-size="21" font-weight="bold">ARA 1863 — preservation priority by road</text>
+<text x="28" y="79" fill="#a9b8d8" font-size="14">Old Salt Route</text>
+<rect x="230" y="62" width="430" height="22" rx="7" fill="#d6c48f"/>
+<text x="672" y="79" fill="#e8eefc" font-size="14" font-weight="bold">34.8</text>
+<text x="28" y="123" fill="#a9b8d8" font-size="14">Royal Ridge Road</text>
+<rect x="230" y="106" width="394" height="22" rx="7" fill="#d6c48f"/>
+<text x="636" y="123" fill="#e8eefc" font-size="14" font-weight="bold">31.9</text>
+<text x="28" y="167" fill="#a9b8d8" font-size="14">Coastal Post Road</text>
+<rect x="230" y="150" width="252" height="22" rx="7" fill="#d6c48f"/>
+<text x="494" y="167" fill="#e8eefc" font-size="14" font-weight="bold">20.4</text>
+<text x="28" y="211" fill="#a9b8d8" font-size="14">Imperial Stone Highway</text>
+<rect x="230" y="194" width="213" height="22" rx="7" fill="#d6c48f"/>
+<text x="455" y="211" fill="#e8eefc" font-size="14" font-weight="bold">17.3</text>
+<text x="28" y="255" fill="#a9b8d8" font-size="14">Desert Telegraph Road</text>
+<rect x="230" y="238" width="192" height="22" rx="7" fill="#d6c48f"/>
+<text x="434" y="255" fill="#e8eefc" font-size="14" font-weight="bold">15.6</text>
+<text x="28" y="299" fill="#a9b8d8" font-size="14">Forest Timber Road</text>
+<rect x="230" y="282" width="123" height="22" rx="7" fill="#d6c48f"/>
+<text x="365" y="299" fill="#e8eefc" font-size="14" font-weight="bold">10.0</text>
+</svg>
