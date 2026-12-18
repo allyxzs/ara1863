@@ -1,0 +1,58 @@
+{
+  "roads": [
+    {
+      "name": "Royal Ridge Road",
+      "built_year": 1877,
+      "length_km": 412,
+      "surface": "gravel",
+      "condition": 2,
+      "heritage_sites": 38,
+      "stops": 14
+    },
+    {
+      "name": "Old Salt Route",
+      "built_year": 1903,
+      "length_km": 268,
+      "surface": "dirt",
+      "condition": 2,
+      "heritage_sites": 29,
+      "stops": 11
+    },
+    {
+      "name": "Coastal Post Road",
+      "built_year": 1926,
+      "length_km": 356,
+      "surface": "paved",
+      "condition": 4,
+      "heritage_sites": 24,
+      "stops": 18
+    },
+    {
+      "name": "Desert Telegraph Road",
+      "built_year": 1911,
+      "length_km": 624,
+      "surface": "dirt",
+      "condition": 3,
+      "heritage_sites": 17,
+      "stops": 9
+    },
+    {
+      "name": "Imperial Stone Highway",
+      "built_year": 1898,
+      "length_km": 890,
+      "surface": "paved",
+      "condition": 3,
+      "heritage_sites": 31,
+      "stops": 22
+    },
+    {
+      "name": "Forest Timber Road",
+      "built_year": 1948,
+      "length_km": 290,
+      "surface": "gravel",
+      "condition": 5,
+      "heritage_sites": 9,
+      "stops": 7
+    }
+  ]
+}
